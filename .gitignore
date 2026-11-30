@@ -1,0 +1,30 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/ms-simon-movilidad
+/pos
+/bin/
+/tmp/
+
+# Test binary and coverage
+*.test
+*.out
+coverage.*
+
+# Go workspace
+go.work
+go.work.sum
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Vendor & IDEs
+/vendor/
+.idea/
+.vscode/
+.DS_Store
